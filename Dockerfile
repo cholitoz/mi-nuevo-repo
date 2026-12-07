@@ -5,4 +5,5 @@ WORKDIR /app
 COPY app.py .
 
 ##Etapa de ejecucion - docker run
+EXPOSE 8000
 CMD ["python", "app.py"]
