@@ -1,0 +1,11 @@
+{
+  "name": "mi-nuevo-repo",
+  "version": "1.0.1",
+  "private": true,
+  "scripts": {
+    "build": "esbuild index.js --bundle --platform=node --outfile=dist/index.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0"
+  }
+}
