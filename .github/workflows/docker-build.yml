@@ -9,8 +9,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Build image
-        run: docker build --tag python-hola-mundo:${{ github.sha }} .
+      - uses: actions/checkout@v4
+      - name: Build Docker image
+        run: docker build -t cholitoz/mi-segunda-imagen:${{ github.run_id }} .
